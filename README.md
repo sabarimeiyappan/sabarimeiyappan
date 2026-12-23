@@ -8,4 +8,4 @@
 
 #### 📫 Connect with Me
 - **Email:** sabarimeiyappan594@gmail.com
-- **Live App:** [neet-mastery-beryl.vercel.app](https://neet-mastery-beryl.vercel.app/)
+- **Live App:** neet-mastery-67wk.vercel.app
